@@ -1,5 +1,7 @@
 # medium
 
+[![CI](https://github.com/jaycewalzer1/kusama/actions/workflows/ci.yml/badge.svg)](https://github.com/jaycewalzer1/kusama/actions/workflows/ci.yml)
+
 A deterministic rendering substrate. You hand it a JSON program; it validates the program against a
 profile, draws it with p5 and p5.brush inside a pinned headless Chromium, and returns the exact same
 bytes every time.
